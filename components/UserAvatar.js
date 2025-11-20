@@ -10,8 +10,8 @@ export default async function UserAvatar({ uid }) {
   const user = await response.json();
 
   return (
-    <div className={styles.avatar}>
-      <Image src={user.image} alt={user.name} width={40} height={40} className={styles.avatarImage} />
+    <div className="flex items-center gap-12px mb-12px">
+      <Image src={user.image} alt={user.name} width={40} height={40} className="rounded-full object-fit-cover flex-0" />
       <span className={styles.userInfo}>
         <h3>{user.name}</h3>
         <p>{user.title}</p>
